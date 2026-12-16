@@ -1,0 +1,34 @@
+name: Auto Residential ProxyIP Pool
+
+on:
+  schedule:
+    # 国际标准时间 (UTC)，每 6 小时执行一次（17 分，错开其他流水线）
+    - cron: '17 */6 * * *'
+  workflow_dispatch: # 允许在网页上随时手动点击运行
+
+permissions:
+  contents: write
+
+jobs:
+  run-proxyip-pool:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库代码
+        uses: actions/checkout@v4
+
+      - name: 设置 Python 运行环境
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: 执行家宽 ProxyIP 落地池筛选与验真
+        run: |
+          python proxyip_pool.py
+
+      - name: 提交并推送到仓库
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add residential_proxyip.txt residential_proxyip.json
+          git commit -m "Auto update residential ProxyIP pool: $(date +'%Y-%m-%d %H:%M:%S')" || exit 0
+          git push

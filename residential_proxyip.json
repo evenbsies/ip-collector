@@ -1,22 +1,6 @@
 {
-  "updated_at": "2026-12-18T12:59:03.500151+00:00",
+  "updated_at": "2026-12-18T22:09:43.621500+00:00",
   "verified": [
-    {
-      "ip": "219.76.13.167",
-      "port": 443,
-      "tag": "HK",
-      "isp": "PCCW IMS Limited",
-      "org": "Hong Kong Telecommunications (HKT) Limited",
-      "as": "AS4760 HKT Limited",
-      "city": "Central",
-      "isp_key": "HKT",
-      "exit_ip": "219.76.13.167",
-      "exit_loc": "HK",
-      "latency_ms": 860,
-      "method": "trace",
-      "verified": true,
-      "name": "香港-家宽-P01"
-    },
     {
       "ip": "219.76.13.169",
       "port": 443,
@@ -28,7 +12,23 @@
       "isp_key": "HKT",
       "exit_ip": "219.76.13.169",
       "exit_loc": "HK",
-      "latency_ms": 879,
+      "latency_ms": 851,
+      "method": "trace",
+      "verified": true,
+      "name": "香港-家宽-P01"
+    },
+    {
+      "ip": "219.76.13.167",
+      "port": 443,
+      "tag": "HK",
+      "isp": "PCCW IMS Limited",
+      "org": "Hong Kong Telecommunications (HKT) Limited",
+      "as": "AS4760 HKT Limited",
+      "city": "Central",
+      "isp_key": "HKT",
+      "exit_ip": "219.76.13.167",
+      "exit_loc": "HK",
+      "latency_ms": 855,
       "method": "trace",
       "verified": true,
       "name": "香港-家宽-P02"
@@ -44,7 +44,7 @@
       "isp_key": "HKT",
       "exit_ip": "219.76.13.166",
       "exit_loc": "HK",
-      "latency_ms": 892,
+      "latency_ms": 886,
       "method": "trace",
       "verified": true,
       "name": "香港-家宽-P03"
@@ -62,7 +62,7 @@
       "exit_as": "AS7018 AT&T Enterprises, LLC",
       "exit_ip": "2600:1700:b2f2:8100::25",
       "exit_loc": "US",
-      "latency_ms": 146,
+      "latency_ms": 144,
       "method": "trace",
       "verified": true,
       "name": "美国-ATT-P01"
@@ -78,9 +78,9 @@
       "isp_key": "AT&T",
       "exit_isp": "AT&T Enterprises, LLC",
       "exit_as": "AS7018 AT&T Enterprises, LLC",
-      "exit_ip": "2600:1700:dc30:a10:e515:9db0:f52a:2786",
+      "exit_ip": "2600:1700:dc30:a10:84fb:402b:5cec:e5f8",
       "exit_loc": "US",
-      "latency_ms": 151,
+      "latency_ms": 147,
       "method": "trace",
       "verified": true,
       "name": "美国-ATT-P02"
@@ -98,7 +98,7 @@
       "exit_as": "AS701 Verizon Business",
       "exit_ip": "2600:4040:947f:fe00::1e9e",
       "exit_loc": "US",
-      "latency_ms": 163,
+      "latency_ms": 148,
       "method": "trace",
       "verified": true,
       "name": "美国-家宽-P01"
@@ -114,7 +114,7 @@
       "isp_key": "Verizon",
       "exit_ip": "71.168.153.36",
       "exit_loc": "US",
-      "latency_ms": 164,
+      "latency_ms": 149,
       "method": "trace",
       "verified": true,
       "name": "美国-家宽-P02"
@@ -132,7 +132,7 @@
       "exit_as": "AS7018 AT&T Enterprises, LLC",
       "exit_ip": "2600:1700:3380:15d0::444",
       "exit_loc": "US",
-      "latency_ms": 174,
+      "latency_ms": 166,
       "method": "trace",
       "verified": true,
       "name": "美国-ATT-P03"
@@ -150,7 +150,7 @@
       "exit_as": "AS6128 Cablevision Systems Corp.",
       "exit_ip": "2600:4809:21f1:8400::6dc3",
       "exit_loc": "US",
-      "latency_ms": 176,
+      "latency_ms": 175,
       "method": "trace",
       "verified": true,
       "name": "美国-家宽-P03"
@@ -166,7 +166,7 @@
       "isp_key": "Charter",
       "exit_ip": "174.108.80.25",
       "exit_loc": "US",
-      "latency_ms": 233,
+      "latency_ms": 221,
       "method": "trace",
       "verified": true,
       "name": "美国-家宽-P04"
@@ -184,28 +184,10 @@
       "exit_as": "AS7922 Comcast Cable Communications, LLC",
       "exit_ip": "2601:40f:4000:3970::1",
       "exit_loc": "US",
-      "latency_ms": 233,
+      "latency_ms": 237,
       "method": "trace",
       "verified": true,
       "name": "美国-家宽-P05"
-    },
-    {
-      "ip": "70.249.178.241",
-      "port": 443,
-      "tag": "US",
-      "isp": "AT&T Enterprises, LLC",
-      "org": "AT&T Enterprises, LLC",
-      "as": "AS7018 AT&T Enterprises, LLC",
-      "city": "Milwaukee",
-      "isp_key": "AT&T",
-      "exit_isp": "AT&T Enterprises, LLC",
-      "exit_as": "AS7018 AT&T Enterprises, LLC",
-      "exit_ip": "2600:1700:1331:ac0:44e5:b4fc:632b:c936",
-      "exit_loc": "US",
-      "latency_ms": 239,
-      "method": "trace",
-      "verified": true,
-      "name": "美国-ATT-P04"
     },
     {
       "ip": "68.43.17.231",
@@ -220,7 +202,7 @@
       "exit_as": "AS7922 Comcast Cable Communications, LLC",
       "exit_ip": "2601:410:8700:e4f0:ded8:7cff:fe27:dd67",
       "exit_loc": "US",
-      "latency_ms": 242,
+      "latency_ms": 250,
       "method": "trace",
       "verified": true,
       "name": "美国-家宽-P06"
@@ -236,10 +218,26 @@
       "isp_key": "AT&T",
       "exit_ip": "99.63.206.163",
       "exit_loc": "US",
-      "latency_ms": 293,
+      "latency_ms": 291,
       "method": "trace",
       "verified": true,
-      "name": "美国-ATT-P05"
+      "name": "美国-ATT-P04"
+    },
+    {
+      "ip": "172.117.126.136",
+      "port": 443,
+      "tag": "US",
+      "isp": "Charter Communications",
+      "org": "Spectrum",
+      "as": "AS20001 Charter Communications Inc",
+      "city": "Huntington Beach",
+      "isp_key": "Charter",
+      "exit_ip": "172.117.126.136",
+      "exit_loc": "US",
+      "latency_ms": 341,
+      "method": "trace",
+      "verified": true,
+      "name": "美国-家宽-P07"
     },
     {
       "ip": "70.229.10.106",
@@ -254,7 +252,25 @@
       "exit_as": "AS7018 AT&T Enterprises, LLC",
       "exit_ip": "2600:1700:5fa0:ff40:60c1:1973:15c8:d344",
       "exit_loc": "US",
-      "latency_ms": 375,
+      "latency_ms": 349,
+      "method": "trace",
+      "verified": true,
+      "name": "美国-ATT-P05"
+    },
+    {
+      "ip": "70.249.178.241",
+      "port": 443,
+      "tag": "US",
+      "isp": "AT&T Enterprises, LLC",
+      "org": "AT&T Enterprises, LLC",
+      "as": "AS7018 AT&T Enterprises, LLC",
+      "city": "Milwaukee",
+      "isp_key": "AT&T",
+      "exit_isp": "AT&T Enterprises, LLC",
+      "exit_as": "AS7018 AT&T Enterprises, LLC",
+      "exit_ip": "2600:1700:1331:ac0:44e5:b4fc:632b:c936",
+      "exit_loc": "US",
+      "latency_ms": 5422,
       "method": "trace",
       "verified": true,
       "name": "美国-ATT-P06"
